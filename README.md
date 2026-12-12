@@ -7,6 +7,7 @@ Final-year engineering student @ESPRIT · AI for FinTech
 - **[AlphaRoom](https://github.com/nadhmi54/AlphaRoom)**: trading room simulator (NestJS, React, PostgreSQL)
 - **[BVMT Diversification](https://github.com/nadhmi54/diversification-bvmt)**: unsupervised learning on 75 Tunis Stock Exchange stocks (Python, scikit-learn, Streamlit)
 - **[Kredia](https://github.com/chebaane1/Esprit-PIDEV-4INFINI-2026-Kredia)**: intelligent microfinance platform (Angular, Spring Boot)
+- **[NoorCity](https://github.com/charrada-amine/PIDEV_3A7_Unity-Force)**: smart urban lighting management (JavaFX, Symfony, Arduino, ESP32)
 
 ## Tech
 
