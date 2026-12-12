@@ -1,7 +1,6 @@
 # Hi, I'm Mohamed Youssef Mellouli 👋
 
-Final-year engineering student at **ESPRIT** (Tunis), working on AI applied to finance.
-
+Final-year engineering student @ESPRIT · AI for FinTech
 ## Selected projects
 
 - **[CollateralGPT](https://github.com/MohamedYoussefMellouli/CollateralGPT)**: RAG assistant that analyzes collateral disputes (Python, FastAPI, LangChain, Mistral 7B)
